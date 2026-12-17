@@ -50,7 +50,7 @@ The repositories below are **public product showcases and documentation**. Propr
 
 **[Explore PROCESS IN — Company & Product Portfolio](https://github.com/stambolce/process-in)**
 
-**[Complete 41-domain registry — English](https://github.com/stambolce/process-in/blob/main/docs/registry.en.md) · [Македонски](https://github.com/stambolce/process-in/blob/main/docs/registry.mk.md)**
+**[Complete Project registry — English](https://github.com/stambolce/process-in/blob/main/docs/registry.en.md) · [Македонски](https://github.com/stambolce/process-in/blob/main/docs/registry.mk.md)**
 
 </div>
 
